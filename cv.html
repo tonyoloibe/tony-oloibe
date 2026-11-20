@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tony Kipruto Oloibe — CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,560;8..60,650&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --ink: #1b2422;
+        --muted: #5d675f;
+        --line: #d9d3c7;
+        --teal: #0c3d38;
+        --copper: #9a4514;
+        --paper: #f7f4ee;
+      }
+
+      * { box-sizing: border-box; }
+
+      @page { size: A4; margin: 11mm 13mm 12mm; }
+
+      html, body { margin: 0; padding: 0; }
+
+      body {
+        color: var(--ink);
+        background: #e7e2d8;
+        font-family: "Libre Franklin", "Segoe UI", sans-serif;
+        font-size: 10.4px;
+        line-height: 1.38;
+      }
+
+      .sheet {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 16px auto;
+        padding: 13mm 14mm 12mm;
+        background: white;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        gap: 18px;
+        align-items: flex-end;
+        border-bottom: 2.5px solid var(--teal);
+        padding-bottom: 8px;
+      }
+
+      h1 {
+        margin: 0;
+        font-family: "Source Serif 4", Georgia, serif;
+        font-size: 26px;
+        font-weight: 650;
+        letter-spacing: -0.03em;
+        line-height: 0.95;
+        color: var(--teal);
+      }
+
+      .role {
+        margin: 4px 0 0;
+        font-size: 11px;
+        font-weight: 650;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--copper);
+      }
+
+      .contact {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        text-align: right;
+        color: var(--muted);
+        font-size: 9.6px;
+        line-height: 1.45;
+      }
+
+      .contact a { color: var(--ink); text-decoration: none; }
+
+      .summary {
+        margin: 8px 0 0;
+        max-width: 100%;
+      }
+
+      h2 {
+        margin: 11px 0 4px;
+        padding-bottom: 2px;
+        border-bottom: 1px solid var(--line);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--teal);
+      }
+
+      .job { margin-top: 7px; }
+
+      .job-top, .edu-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        align-items: baseline;
+      }
+
+      h3 {
+        margin: 0;
+        font-size: 11.4px;
+        font-weight: 700;
+      }
+
+      .when {
+        color: var(--muted);
+        font-size: 9.5px;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      .org { margin: 0; color: var(--copper); font-weight: 650; font-size: 10.2px; }
+
+      ul { margin: 2px 0 0; padding-left: 14px; }
+      li { margin: 0 0 1px; }
+      li::marker { color: var(--teal); }
+
+      .split {
+        display: grid;
+        grid-template-columns: 1.35fr 0.85fr;
+        gap: 16px;
+      }
+
+      .skills {
+        display: grid;
+        grid-template-columns: 92px 1fr;
+        gap: 1px 8px;
+        margin: 3px 0 0;
+      }
+
+      .skills dt { margin: 0; font-weight: 700; }
+      .skills dd { margin: 0; }
+
+      .note { margin: 5px 0 0; color: var(--muted); }
+
+      .referees {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 7px;
+        margin: 4px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .referees li {
+        margin: 0;
+        padding: 5px 7px 6px;
+        border: 1px solid var(--line);
+        border-top: 2.5px solid var(--teal);
+        list-style: none;
+      }
+
+      .referees strong { display: block; font-size: 10.4px; }
+      .referees span { display: block; color: var(--muted); font-size: 9px; line-height: 1.3; }
+      .referees .title { color: var(--copper); font-weight: 650; }
+
+      @media print {
+        body { background: white; }
+        .sheet { width: auto; min-height: 0; margin: 0; padding: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="sheet">
+      <header>
+        <div>
+          <h1>Tony Kipruto Oloibe</h1>
+          <p class="role">Electrical &amp; Electronic Engineering Graduate</p>
+        </div>
+        <ul class="contact">
+          <li>Nairobi, Kenya</li>
+          <li><a href="tel:+254720082768">+254 720 082 768</a></li>
+          <li><a href="mailto:oloibetony@gmail.com">oloibetony@gmail.com</a></li>
+          <li><a href="https://linkedin.com/in/tony-oloibe">linkedin.com/in/tony-oloibe</a></li>
+          <li><a href="https://tonyoloibe.github.io/tony-oloibe/">tonyoloibe.github.io/tony-oloibe</a></li>
+        </ul>
+      </header>
+
+      <p class="summary">
+        Electrical and electronic engineering graduate with recent work in frequency
+        spectrum management, equipment type approval, industrial maintenance, and technical
+        reporting. Strongest in analysis, regulatory workflows, clear documentation, and
+        practical problem-solving.
+      </p>
+
+      <h2>Experience</h2>
+
+      <section class="job">
+        <div class="job-top">
+          <h3>Intern, Standards and Resource Management</h3>
+          <span class="when">Nov 2025 – Oct 2026</span>
+        </div>
+        <p class="org">Communications Authority of Kenya · Nairobi</p>
+        <ul>
+          <li>Reviewed spectrum use and broadcast coverage for 50+ FM and digital TV sites, contributing to a reported 20% increase in signal reach.</li>
+          <li>Maintained 1,200+ active allocations in the national Spectrum Management and Monitoring System, with full data integrity.</li>
+          <li>Resolved 18 radio-frequency interference complaints and helped improve response turnaround by 20%.</li>
+          <li>Calculated spectrum fees and prepared invoice requisitions for 50+ assignments valued at KSh 4.2 million.</li>
+          <li>Completed 52 technical evaluations of telecommunications and radio equipment and prepared 48 type-approval certificates.</li>
+          <li>Processed 500+ licensing applications for aircraft, private, and maritime networks, supporting a 15% improvement in workflow time under the National Table of Frequency Allocations.</li>
+        </ul>
+      </section>
+
+      <section class="job">
+        <div class="job-top">
+          <h3>Electrical Engineering Intern</h3>
+          <span class="when">Sep – Nov 2025</span>
+        </div>
+        <p class="org">PG Bison Kenya · Nairobi</p>
+        <ul>
+          <li>Maintained factory electrical systems and carried out scheduled preventive maintenance.</li>
+          <li>Diagnosed machine breakdowns with production teams to help limit downtime.</li>
+          <li>Supported installation and commissioning, operator guidance, and maintenance logs.</li>
+        </ul>
+      </section>
+
+      <section class="job">
+        <div class="job-top">
+          <h3>Project and Technical Support Intern</h3>
+          <span class="when">Aug – Sep 2025</span>
+        </div>
+        <p class="org">Sinohydro Corporation · Nairobi</p>
+        <ul>
+          <li>Reviewed tenders on the Public Procurement Information Portal and MyGov, and assisted with tender documents, FIDIC contracts, and bills of quantities.</li>
+          <li>Researched Pelton, Francis, and Kaplan turbines and wrote reports for the Nairobi River Basin Ecological Restoration programme.</li>
+        </ul>
+      </section>
+
+      <section class="job">
+        <div class="job-top">
+          <h3>Engineering Attachee</h3>
+          <span class="when">Aug 2024</span>
+        </div>
+        <p class="org">Kenya Pipeline Company</p>
+        <ul>
+          <li>Monitored PLC, SCADA, and HMI systems used in pipeline operations.</li>
+          <li>Supported maintenance of leak-detection, fire-detection, and safety-alarm systems.</li>
+        </ul>
+      </section>
+
+      <div class="split">
+        <div>
+          <h2>Education</h2>
+          <section class="job">
+            <div class="edu-top">
+              <h3>BSc Electrical &amp; Electronic Engineering</h3>
+              <span class="when">Graduated Sep 2025</span>
+            </div>
+            <p class="org">University of Nairobi · Second Class Honours, Upper Division</p>
+          </section>
+          <section class="job">
+            <div class="edu-top">
+              <h3>KCSE, Grade A−</h3>
+              <span class="when">Moi High School Kabarak</span>
+            </div>
+          </section>
+
+          <h2>Certification</h2>
+          <section class="job">
+            <div class="edu-top">
+              <h3>Huawei Certified ICT Associate, Cloud Service</h3>
+              <span class="when">2024 – 2027</span>
+            </div>
+          </section>
+        </div>
+        <div>
+          <h2>Skills</h2>
+          <dl class="skills">
+            <dt>Engineering</dt>
+            <dd>Spectrum management, type approval, IoT, PLC, SCADA, HMI</dd>
+            <dt>Platforms</dt>
+            <dd>Huawei Cloud, SMMS, Microsoft 365</dd>
+            <dt>Practice</dt>
+            <dd>Reporting, procurement support, teamwork</dd>
+          </dl>
+          <h2>Projects</h2>
+          <section class="job">
+            <h3>Wireless sensor network</h3>
+            <p class="org">Environmental monitoring with microcontrollers and wireless links.</p>
+          </section>
+          <section class="job">
+            <h3>Hydro-turbine governor</h3>
+            <p class="org">Control design using power-regulation principles.</p>
+          </section>
+        </div>
+      </div>
+
+      <h2>References</h2>
+      <ul class="referees">
+        <li>
+          <strong>Winnie Koech</strong>
+          <span class="title">Head of Wealth &amp; Investments</span>
+          <span>Stanbic Bank Kenya Limited</span>
+        </li>
+        <li>
+          <strong>Charles Gitonga</strong>
+          <span class="title">Principal Officer, Frequency Assignment</span>
+          <span>Communications Authority of Kenya</span>
+        </li>
+        <li>
+          <strong>Caroline Cherotich</strong>
+          <span class="title">Frequency Monitoring Officer</span>
+          <span>Communications Authority of Kenya</span>
+        </li>
+      </ul>
+      <p class="note">Contact details available on request.</p>
+    </article>
+  </body>
+</html>
